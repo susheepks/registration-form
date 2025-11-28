@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+    <div class="form-wrapper">
+
+        <!-- ---------------- FORM SECTION ---------------- -->
+        <div class="form-container" id="formSection">
+            <h2>Student Registration</h2>
+
+            <form id="regForm">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+
+                <label for="email">Email ID</label>
+                <input type="email" id="email" placeholder="Enter your Email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" placeholder="Enter your Phone number" required>
+
+                <label>Gender</label>
+                <div class="gender-group">
+                    <label><input type="radio" name="gender" value="Male" required> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                    <label><input type="radio" name="gender" value="Other"> Other</label>
+                </div>
+
+                <label for="course">Select Course</label>
+                <select id="course" required>
+                    <option value="">-- Select Course --</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BSc CS">BSc CS</option>
+                    <option value="B.Tech">B.Tech</option>
+                    <option value="MCA">MCA</option>
+                    <option value="Diploma CS">Diploma in CS</option>
+                </select>
+
+                <label for="address">Address</label>
+                <textarea id="address" rows="3" placeholder="Enter your address" required></textarea>
+
+                <button type="submit" id="submitBtn">Submit Application</button>
+            </form>
+        </div>
+
+
+        <!-- ---------------- RESULT SECTION ---------------- -->
+        <div class="form-container" id="resultSection" style="display:none">
+            <h2>Registration Successful</h2>
+
+            <p><strong>Name:</strong> <span id="r-name"></span></p>
+            <p><strong>Email:</strong> <span id="r-email"></span></p>
+            <p><strong>Phone:</strong> <span id="r-phone"></span></p>
+            <p><strong>Gender:</strong> <span id="r-gender"></span></p>
+            <p><strong>Course:</strong> <span id="r-course"></span></p>
+            <p><strong>Address:</strong> <span id="r-address"></span></p>
+
+            <button id="backBtn">Back to Form</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
